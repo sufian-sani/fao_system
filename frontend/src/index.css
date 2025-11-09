@@ -1,0 +1,14 @@
+/* src/index.css (import in main.jsx if desired) */
+@page {
+  size: A4;
+  margin: 16mm;
+}
+@media print {
+  body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .page-break {
+    page-break-before: always;
+  }
+}
